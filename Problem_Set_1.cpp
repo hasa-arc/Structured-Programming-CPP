@@ -85,7 +85,6 @@ int main() {
     cout << A << '\n' << B;
 }
 
-
 #include <iostream>
 using namespace std;
 int main() {
@@ -113,3 +112,12 @@ int main() {
     cout << (N / 100) + ((N / 10)%10) + (N % 10); 
 }
 */
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 12. Seconds Converter: A digital clock records time as a number of seconds. Given the total number of seconds, convert it into hours, minutes and seconds
+    int S;
+    cin >> S;
+    cout << (S / 3600) << (S % 3600) << (S % 60);
+}
