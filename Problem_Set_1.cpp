@@ -133,3 +133,13 @@ int main() {
     return 0;
 }
 
+#include <iostream>
+using namespace std;
+// problem 14
+int main() {
+    double P, R, T;
+    cin >> P >> R >> T;
+    double interest = (P * R * T) / 100.0;
+    cout << interest;
+    return 0;
+}
