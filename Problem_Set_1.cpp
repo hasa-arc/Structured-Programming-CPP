@@ -53,7 +53,7 @@ int main() {
     cout << M / 60 <<'\n'; 
     cout << M % 60; 
 }
-*/
+
 #include <iostream>
 using namespace std;
 int main() {
@@ -61,6 +61,55 @@ int main() {
     int A, B, C;
     cin >> A >> B >> C;
     cout << (A+B+C) <<'\n'; 
-        cout << (A+B+C) / 3.0; 
+    cout << (A+B+C) / 3.0; 
 }
 
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 7. Celsius to Fahrenheit: Given a temperature in Celsius, convert it to Fahrenheit.
+    int  C;
+    cin >> C;
+    cout << (C * 9/5) + 32; 
+}
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 8. Swap Two Values: You are given two integers A and B. Swap their values using arithmetic operations.
+    int A, B;
+    cin >> A >> B;
+    A = A+B;
+    B = A-B;
+    A = A-B;
+    cout << A << '\n' << B;
+}
+
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 9. Last Digit: Given a positive integer N, print its last digit.
+    int N;
+    cin >> N;
+    cout << N % 10; 
+}
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 10. Remove the Last Digit: Given a positive integer N, remove its last digit and print the remaining number.
+    int N;
+    cin >> N;
+    cout << N / 10; 
+}
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 11. Sum of Digits: Given a three-digit positive integer, calculate the sum of its digits.
+    int N;
+    cin >> N;
+    cout << (N / 100) + ((N / 10)%10) + (N % 10); 
+}
+*/
