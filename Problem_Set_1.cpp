@@ -34,13 +34,33 @@ int main() {
     cin >> L >> W;
     cout << 2 * (L + W);   
 }
-*/
 
 #include <iostream>
 using namespace std;
 int main() {
-    // problem 3. Rectangle Perimeter: Given the length and width of a rectangle, calculate its perimeter.
-    int L, W;
-    cin >> L >> W;
-    cout << 2 * (L + W);   
+    // problem 4. Average of Three Numbers: Given three integers, calculate their average.
+    int A, B, C;
+    cin >> A >> B >> C;
+    cout << (A+B+C)/3.0;   
 }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 5. Convert Minutes to Hours: A student spends M minutes studying. Convert this time into hours and the remaining minutes.
+    int M;
+    cin >> M;
+    cout << M / 60 <<'\n'; 
+    cout << M % 60; 
+}
+*/
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 6. Total and Average: A student receives marks in three subjects. Calculate the total marks and the average marks
+    int A, B, C;
+    cin >> A >> B >> C;
+    cout << (A+B+C) <<'\n'; 
+        cout << (A+B+C) / 3.0; 
+}
+
