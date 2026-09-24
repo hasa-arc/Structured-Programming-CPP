@@ -154,3 +154,15 @@ int main() {
     cout << newPrice;
     return 0;
 }
+
+#include <iostream>
+using namespace std;
+// problem 16
+int main() {
+    int N;
+    cin >> N;
+    int tens = N / 10;
+    int ones = N % 10;
+    cout << ones * 10 + tens;
+    return 0;
+}
