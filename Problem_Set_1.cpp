@@ -121,3 +121,15 @@ int main() {
     cin >> S;
     cout << (S / 3600) << (S % 3600) << (S % 60);
 }
+
+#include <iostream>
+using namespace std;
+// problem 13
+int main() {
+    double P;
+    cin >> P;
+    double total = P + (P * 0.10);
+    cout << total;
+    return 0;
+}
+
