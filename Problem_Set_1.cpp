@@ -143,3 +143,14 @@ int main() {
     cout << interest;
     return 0;
 }
+
+#include <iostream>
+using namespace std;
+// problem 15
+int main() {
+    double P;
+    cin >> P;
+    double newPrice = P - (P * 0.15);
+    cout << newPrice;
+    return 0;
+}
