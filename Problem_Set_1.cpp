@@ -119,29 +119,25 @@ int main() {
     // problem 12. Seconds Converter: A digital clock records time as a number of seconds. Given the total number of seconds, convert it into hours, minutes and seconds
     int S;
     cin >> S;
-    cout << (S / 3600) << (S % 3600) << (S % 60);
+    cout << (S / 3600) <<' '<< (S % 3600) / 60 <<' ' << (S % 60);
 }
 
 #include <iostream>
 using namespace std;
-// problem 13
+// problem 13. Bill Calculator: A restaurant adds a service charge equal to 10% of the meal price. Given the meal price, calculate the total bill.
 int main() {
-    double P;
+    int P;
     cin >> P;
-    double total = P + (P * 0.10);
-    cout << total;
-    return 0;
+    cout << P + (P * 0.10);
 }
 
 #include <iostream>
 using namespace std;
-// problem 14
+// problem 14 Simple Interest: Given the principal amount P, annual interest rate R and time T in years, calculate the simple interest.
 int main() {
-    double P, R, T;
+    int P, R, T;
     cin >> P >> R >> T;
-    double interest = (P * R * T) / 100.0;
-    cout << interest;
-    return 0;
+    cout << (P * R * T) / 100;
 }
 
 #include <iostream>
