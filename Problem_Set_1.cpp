@@ -142,18 +142,16 @@ int main() {
 
 #include <iostream>
 using namespace std;
-// problem 15
+// problem 15 Shopping Discount: A shop gives a 15% discount on every purchase. Given the original price of a product, calculate the price after the discount.
 int main() {
-    double P;
+    int P;
     cin >> P;
-    double newPrice = P - (P * 0.15);
-    cout << newPrice;
-    return 0;
+    cout << P - (P * 0.15);
 }
 
 #include <iostream>
 using namespace std;
-// problem 16
+// problem 16 Two-Digit Number Reversal: Given a two-digit integer, reverse its digits.
 int main() {
     int N;
     cin >> N;
@@ -161,4 +159,22 @@ int main() {
     int ones = N % 10;
     cout << ones * 10 + tens;
     return 0;
+}
+
+#include <iostream>
+using namespace std;
+// problem 17 Age in Days: Given a person's age in years, calculate approximately how many days they have lived. Assume every year has exactly 365 days.
+int main() {
+    int Y;
+    cin >> Y;
+    cout << (Y * 365);
+}
+
+#include <iostream>
+using namespace std;
+// problem 18 Salary Calculator: An employee has a basic salary B. The employee receives a house allowance of 20% of the basic salary and a medical allowance of 10%. Calculate the total salary
+int main() {
+    int B;
+    cin >> B;
+    cout << B + (B * 0.20) + (B * 0.10);
 }
