@@ -160,3 +160,16 @@ int main(){
         cout << "No";
     
 }
+
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 13. Both Even: Given two integers A and B, determine whether at least one of them is even
+    int A, B;
+    cin >> A >> B;    
+    if ( A % 2==0 || B % 2 == 0)
+        cout << "Yes";
+    else 
+        cout << "No";
+    
+}
