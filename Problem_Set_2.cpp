@@ -148,3 +148,15 @@ int main() {
         cout << "No Discount";
  }
  
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 12. Both Even: Given two integers A and B, determine whether both numbers are even.
+    int A, B;
+    cin >> A >> B;    
+    if ( A % 2==0 && B % 2 == 0)
+        cout << "Yes";
+    else 
+        cout << "No";
+    
+}
