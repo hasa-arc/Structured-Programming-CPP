@@ -79,3 +79,72 @@ int main() {
         cout << "Fail";
  }
 
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 7. Adult or Minor: A person is considered an adult if their age is at least 18. Given a person's age, determine whether the person is an adult or a minor.
+    int A;
+    cin >> A;
+
+    if (A >= 18)
+        cout << "Adult";
+    else 
+        cout << "Minor";
+ }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 8. Maximum of Three Numbers: Given three integers A, B, and C, find the largest number
+    int A, B, C, X;
+    cin >> A >> B >> C;
+    X = A;
+    
+    if (B > X)
+        cout <<  B;
+    else if (C > X)
+        cout << C;
+    else 
+        cout << X;
+ }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 9. Minimum of Three Numbers: Given three integers A, B, and C, find the smallest number
+    int A, B, C, X;
+    cin >> A >> B >> C;
+    X = A;
+    
+    if (B < X)
+        cout <<  B;
+    else if (C < X)
+        cout << C;
+    else 
+        cout << X;
+ }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 10. Number in Range: Given an integer N, determine whether the number lies between 10 and 20, including both limits.
+    int N;
+    cin >> N;
+    if (10 <= N <= 20)
+        cout << "Yes";
+    else
+        cout << "No";
+ }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 11. Discount Eligibility: A shop gives a discount to customers whose purchase amount is at least 5000 taka. Given the purchase amount, determine whether the customer will receive the discount.
+    int P;
+    cin >> P;
+    if ( P >= 5000)
+        cout << "Discount";
+    else
+        cout << "No Discount";
+ }
+ 
