@@ -25,3 +25,17 @@ int main() {
     else
         cout << "Zero";
  }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 3. Greater Number: Given two integers A and B, print the greater number. If they are equal, print `Equal`.
+    int A, B;
+    cin >> A >> B;
+    if (A > B)
+        cout << A;
+    else if (B > A)
+        cout << B;
+    else 
+        cout << "Equal";
+ }
