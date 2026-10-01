@@ -39,3 +39,43 @@ int main() {
     else 
         cout << "Equal";
  }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 4. Equal or Different: Given two integers A and B, determine whether they are equal.
+    int A, B;
+    cin >> A >> B;
+    if (A == B)
+        cout << "Equal";
+    else 
+        cout << "Different";
+ }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 5. Divisible by 5: Given an integer N, determine whether it is divisible by 5
+    int N;
+    cin >> N;
+    // if (N/5)
+    //if (N % 5)
+    if (N % 5 == 0)
+        cout << "Yes";
+    else 
+        cout << "No";
+ }
+
+#include <iostream>
+using namespace std;
+int main() {
+    // problem 6. Pass or Fail: A student passes an examination if their marks are at least 40. Given the student's marks, determine whether the student has passed.
+    int M;
+    cin >> M;
+
+    if (M >= 40)
+        cout << "Pass";
+    else 
+        cout << "Fail";
+ }
+
