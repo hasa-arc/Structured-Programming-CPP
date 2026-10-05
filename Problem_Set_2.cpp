@@ -199,3 +199,26 @@ int main(){
     else 
         cout << "Not Leap Year";    
 }
+
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 16. Largest and Smallest: Given three integers A, B, and C, print the largest number and the smallest number.
+    int A, B, C, X;
+    cin >> A >> B >> C;
+    X = A;
+    
+    if (B > X)
+        cout <<  B;
+    else if (C > X)
+        cout << C;
+    else 
+        cout << X ;
+    
+    if (B < X)
+        cout <<  B;
+    else if (C < X)
+        cout << C;
+    else 
+        cout << " " << X;
+}
