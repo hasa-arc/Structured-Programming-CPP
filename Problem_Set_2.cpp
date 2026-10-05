@@ -246,3 +246,15 @@ int main(){
     else
         cout << "No";
 }
+
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 20. Triangle Validity: Given three positive integers A, B, and C representing the lengths of three sides, determine whether they can form a triangle. A triangle is possible only if the sum of any two sides is greater than the third side.
+    int A, B, C;
+    cin >> A >> B >> C;
+    if (A+B> C && B+C>A && A+C>B)
+        cout << "Valid";
+    else
+        cout << "Invalid";
+}
