@@ -235,3 +235,14 @@ int main(){
         cout << "No";
 }
 
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 18. Three-Digit Number and Even: Given an integer N, determine whether it is a three-digit positive even number
+    int N;
+    cin >> N;
+    if (N >= 100 && N <= 999 and N % 2==0)
+        cout << "Yes";
+    else
+        cout << "No";
+}
