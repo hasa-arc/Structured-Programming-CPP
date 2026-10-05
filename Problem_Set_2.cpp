@@ -154,7 +154,8 @@ int main(){
     // problem 12. Both Even: Given two integers A and B, determine whether both numbers are even.
     int A, B;
     cin >> A >> B;    
-    if ( A % 2==0 && B % 2 == 0)
+    //if ( A % 2==0 && B % 2 == 0)
+    if ( A % 2==0 and B % 2 == 0)
         cout << "Yes";
     else 
         cout << "No";
