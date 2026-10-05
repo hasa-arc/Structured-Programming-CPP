@@ -250,6 +250,30 @@ int main(){
 #include <iostream>
 using namespace std;
 int main(){
+    // problem 19. Second Largest of Three: Given three different integers A, B, and C, find the second largest number.
+    int A, B, C;
+    cin >> A >> B >> C;
+    
+    int max=A;
+    if (B > max)
+        max = B;
+    if (C > max)
+        max = C;
+        
+    int min=A;
+    if (B < min)
+        min = B;
+    if (C < min)
+        min = C;
+    
+    int total = (A+B+C);
+    int second = (total-max-min);
+    cout << second;
+}
+
+#include <iostream>
+using namespace std;
+int main(){
     // problem 20. Triangle Validity: Given three positive integers A, B, and C representing the lengths of three sides, determine whether they can form a triangle. A triangle is possible only if the sum of any two sides is greater than the third side.
     int A, B, C;
     cin >> A >> B >> C;
