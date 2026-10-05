@@ -222,3 +222,16 @@ int main(){
     else 
         cout << " " << X;
 }
+
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 17. Two-Digit Number: Given an integer N, determine whether it is a two-digit positive number.
+    int N;
+    cin >> N;
+    if (N >= 10 && N <= 99)
+        cout << "Yes";
+    else
+        cout << "No";
+}
+
