@@ -155,6 +155,7 @@ int main(){
     int A, B;
     cin >> A >> B;    
     //if ( A % 2==0 && B % 2 == 0)
+    //if ( A % 2==0 & B % 2 == 0)
     if ( A % 2==0 and B % 2 == 0)
         cout << "Yes";
     else 
@@ -168,8 +169,21 @@ int main(){
     // problem 13. Both Even: Given two integers A and B, determine whether at least one of them is even
     int A, B;
     cin >> A >> B;    
-    if ( A % 2==0 || B % 2 == 0)
+    //if ( A % 2==0 || B % 2 == 0)
+    if ( A % 2==0 or B % 2 == 0)
         cout << "Yes";
     else 
         cout << "No";    
+}
+
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 14.Admission Eligibility: A student is eligible for admission if their mathematics mark is at least 50 and their English mark is at least 40.
+    int M, E;
+    cin >> M >> E;    
+    if ( M>=50 and E >= 40)
+        cout << "Eligible";
+    else 
+        cout << "Not Eligible";    
 }
