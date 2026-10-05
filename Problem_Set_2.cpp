@@ -187,3 +187,15 @@ int main(){
     else 
         cout << "Not Eligible";    
 }
+
+#include <iostream>
+using namespace std;
+int main(){
+    // problem 15. Leap Year: Given a year, determine whether it is a leap year. A year is a leap year if it is divisible by 400, or if it is divisible by 4 but not divisible by 100
+    int Y;
+    cin >> Y;    
+    if ( Y % 400==0 or Y % 4==0 & Y % 100!=0)
+        cout << "Leap Year";
+    else 
+        cout << "Not Leap Year";    
+}
