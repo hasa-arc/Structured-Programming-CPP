@@ -320,3 +320,24 @@ int main() {
     cout << second;
     return 0;
 }
+
+#include <iostream>
+using namespace std;
+// Problem 20
+int main() {
+    int N;
+    cin >> N;
+
+    bool prime = true;
+    for (int i = 2; i * i <= N; i++) {
+        if (N % i == 0) {
+            prime = false;
+            break;
+        }
+    }
+
+    if (prime) cout << "Prime";
+    else cout << "Not Prime";
+
+    return 0;
+}
