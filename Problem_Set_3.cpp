@@ -152,3 +152,70 @@ int main() {
     cout << sum;
     return 0;
 }
+
+#include <iostream>
+using namespace std;
+// Problem 11
+int main() {
+    int x, sum = 0;
+    while (cin >> x && x != 0) {
+        sum += x;
+    }
+
+    cout << sum;
+    return 0;
+}
+
+#include <iostream>
+#include <string>
+using namespace std;
+// Problem 12
+int main() {
+    int x, sum = 0;
+    string ans;
+
+    while (true) {
+        cin >> x;
+        sum += x;
+        cin >> ans;
+        if (ans != "yes") break;
+    }
+
+    cout << sum;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+// Problem 13
+int main() {
+    int N;
+    cin >> N;
+
+    long long fact = 1;
+    for (int i = 1; i <= N; i++) {
+        fact *= i;
+    }
+
+    cout << fact;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int N;
+    cin >> N;
+
+    int even = 0, odd = 0;
+    for (int i = 0; i < N; i++) {
+        int x;
+        cin >> x;
+        if (x % 2 == 0) even++;
+        else odd++;
+    }
+
+    cout << even << " " << odd;
+    return 0;
+}
