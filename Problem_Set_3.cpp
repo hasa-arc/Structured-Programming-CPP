@@ -268,3 +268,55 @@ int main() {
     }
     return 0;
 }
+
+#include <iostream>
+using namespace std;
+// Problem 18
+int main() {
+    int N;
+    cin >> N;
+
+    int largest;
+    cin >> largest;
+
+    for (int i = 1; i < N; i++) {
+        int x;
+        cin >> x;
+        if (x > largest) largest = x;
+    }
+
+    cout << largest;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+// Problem 19
+int main() {
+    int N;
+    cin >> N;
+
+    int largest, second;
+    cin >> largest >> second;
+
+    if (second > largest) {
+        int temp = largest;
+        largest = second;
+        second = temp;
+    }
+
+    for (int i = 2; i < N; i++) {
+        int x;
+        cin >> x;
+
+        if (x > largest) {
+            second = largest;
+            largest = x;
+        } else if (x > second) {
+            second = x;
+        }
+    }
+
+    cout << second;
+    return 0;
+}
