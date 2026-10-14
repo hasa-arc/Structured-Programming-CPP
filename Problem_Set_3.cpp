@@ -85,3 +85,70 @@ int main() {
     cout << count;
     return 0;
 }
+
+#include <iostream>
+using namespace std;
+// Problem 7
+int main() {
+    int N;
+    cin >> N;
+
+    int sum = 0;
+    for (int i = 2; i <= N; i += 2) {
+        sum += i;
+    }
+
+    cout << sum;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+// Problem 8
+int main() {
+    int N;
+    cin >> N;
+
+    int rev = 0;
+    while (N > 0) {
+        rev = rev * 10 + N % 10;
+        N /= 10;
+    }
+
+    cout << rev;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+// Problem 9
+int main() {
+    int N;
+    cin >> N;
+
+    int count = 0;
+    while (N > 0) {
+        count++;
+        N /= 10;
+    }
+
+    cout << count;
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+// Problem 10
+int main() {
+    int N;
+    cin >> N;
+
+    int sum = 0;
+    while (N > 0) {
+        sum += N % 10;
+        N /= 10;
+    }
+
+    cout << sum;
+    return 0;
+}
