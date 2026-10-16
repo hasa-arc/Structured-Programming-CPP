@@ -4,7 +4,6 @@ int main() {
     // problem 1. Even or Odd: Given an integer N, determine whether the number is even or odd
     int N;
     cin >> N;
-
     if (N % 2 == 0)
         cout << 'Even';
     else
@@ -17,7 +16,6 @@ int main() {
     // problem 2. Positive, Negative or Zero: Given an integer N, determine whether it is positive, negative, or zero.
     int N;
     cin >> N;
-
     if (N > 0)
         cout << "Positive";
     else if (N < 0)
@@ -98,8 +96,7 @@ int main() {
     // problem 8. Maximum of Three Numbers: Given three integers A, B, and C, find the largest number
     int A, B, C, X;
     cin >> A >> B >> C;
-    X = A;
-    
+    X = A;    
     if (B > X)
         cout <<  B;
     else if (C > X)
@@ -115,7 +112,6 @@ int main() {
     int A, B, C, X;
     cin >> A >> B >> C;
     X = A;
-    
     if (B < X)
         cout <<  B;
     else if (C < X)
@@ -159,8 +155,7 @@ int main(){
     if ( A % 2==0 and B % 2 == 0)
         cout << "Yes";
     else 
-        cout << "No";
-    
+        cout << "No";    
 }
 
 #include <iostream>
@@ -206,15 +201,13 @@ int main(){
     // problem 16. Largest and Smallest: Given three integers A, B, and C, print the largest number and the smallest number.
     int A, B, C, X;
     cin >> A >> B >> C;
-    X = A;
-    
+    X = A;    
     if (B > X)
         cout <<  B;
     else if (C > X)
         cout << C;
     else 
-        cout << X ;
-    
+        cout << X ;    
     if (B < X)
         cout <<  B;
     else if (C < X)
@@ -252,8 +245,7 @@ using namespace std;
 int main(){
     // problem 19. Second Largest of Three: Given three different integers A, B, and C, find the second largest number.
     int A, B, C;
-    cin >> A >> B >> C;
-    
+    cin >> A >> B >> C;    
     int max=A;
     if (B > max)
         max = B;
