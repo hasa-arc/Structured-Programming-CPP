@@ -182,7 +182,7 @@ int main() {
         if (x % 2 == 0) even++;
         else odd++;
     }
-    cout << even << " " << odd;
+    cout << even << endl << odd;
 }
 
 #include <iostream>
