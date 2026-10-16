@@ -137,9 +137,7 @@ int main() {
     while (cin >> x && x != 0) {
         sum += x;
     }
-
     cout << sum;
-    return 0;
 }
 
 #include <iostream>
@@ -149,16 +147,13 @@ using namespace std;
 int main() {
     int x, sum = 0;
     string ans;
-
     while (true) {
         cin >> x;
         sum += x;
         cin >> ans;
         if (ans != "yes") break;
     }
-
     cout << sum;
-    return 0;
 }
 
 #include <iostream>
@@ -167,14 +162,11 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     long long fact = 1;
     for (int i = 1; i <= N; i++) {
         fact *= i;
     }
-
     cout << fact;
-    return 0;
 }
 
 #include <iostream>
@@ -183,7 +175,6 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     int even = 0, odd = 0;
     for (int i = 0; i < N; i++) {
         int x;
@@ -191,9 +182,7 @@ int main() {
         if (x % 2 == 0) even++;
         else odd++;
     }
-
     cout << even << " " << odd;
-    return 0;
 }
 
 #include <iostream>
@@ -202,14 +191,12 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     for (int i = 1; i <= N; i++) {
         for (int j = 1; j <= i; j++) {
             cout << i;
         }
         cout << endl;
     }
-    return 0;
 }
 
 #include <iostream>
@@ -218,14 +205,12 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     for (int i = 1; i <= N; i++) {
         for (int j = 1; j <= i; j++) {
             cout << "*";
         }
         cout << endl;
     }
-    return 0;
 }
 
 #include <iostream>
@@ -234,7 +219,6 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     for (int i = 1; i <= N; i++) {
         for (int j = 1; j <= N; j++) {
             cout << i * j;
@@ -242,7 +226,6 @@ int main() {
         }
         cout << endl;
     }
-    return 0;
 }
 
 #include <iostream>
@@ -251,18 +234,14 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     int largest;
     cin >> largest;
-
     for (int i = 1; i < N; i++) {
         int x;
         cin >> x;
         if (x > largest) largest = x;
     }
-
     cout << largest;
-    return 0;
 }
 
 #include <iostream>
@@ -271,16 +250,13 @@ using namespace std;
 int main() {
     int N;
     cin >> N;
-
     int largest, second;
     cin >> largest >> second;
-
     if (second > largest) {
         int temp = largest;
         largest = second;
         second = temp;
     }
-
     for (int i = 2; i < N; i++) {
         int x;
         cin >> x;
@@ -292,9 +268,7 @@ int main() {
             second = x;
         }
     }
-
     cout << second;
-    return 0;
 }
 
 #include <iostream>
