@@ -1,1 +1,18 @@
-
+#include <iostream>
+using namespace std;
+//Problem 1: Count Even and Odd Numbers - Given an array of N integers, count the even and odd elements. Print the even count first,followed by the odd count.
+int main(){
+    int n, i, even=0, odd=0, x;
+    cin >> n;
+    
+    for(i=0; i<n; i++){
+        cin >> x;
+        if (x%2==0){
+            even++;
+        }
+        else{
+            odd++;
+        }
+    }
+    cout << even<<" "<< odd;
+}
