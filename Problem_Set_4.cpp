@@ -22,8 +22,7 @@ using namespace std;
 int main(){
 //Problem 2
     int n,L,R, count=0, a[100];
-    cin >> n;
-    
+    cin >> n;    
     for(int i=0; i<n;i++){
         cin>>a[i];
     }
@@ -32,7 +31,7 @@ int main(){
         if( a[i] >=L and a[i] <=R){
             count++;
         }
-    }
-    
+    }    
     cout << count;
 }
+
