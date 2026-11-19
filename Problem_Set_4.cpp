@@ -16,3 +16,23 @@ int main(){
     }
     cout << even<<" "<< odd;
 }
+
+#include <iostream>
+using namespace std;
+int main(){
+
+    int n,L,R, count, a[100];
+    cin >> n;
+    
+    for(int i=0; i<n;i++){
+        cin>>a[i];
+    }
+    cin >> L>>R;
+    for(int i=0; i<n; i++){
+        if( a[i] >=L and a[i] <=R){
+            count++;
+        }
+    }
+    
+    cout << count;
+}
