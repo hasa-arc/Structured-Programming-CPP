@@ -20,7 +20,7 @@ int main(){
 #include <iostream>
 using namespace std;
 int main(){
-
+//Problem 2
     int n,L,R, count, a[100];
     cin >> n;
     
