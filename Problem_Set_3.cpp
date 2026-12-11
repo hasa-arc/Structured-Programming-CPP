@@ -160,9 +160,8 @@ int main() {
 using namespace std;
 // Problem 13
 int main() {
-    int N;
+    int N, fact = 1;
     cin >> N;
-    long long fact = 1;
     for (int i = 1; i <= N; i++) {
         fact =fact* i;
     }
