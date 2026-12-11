@@ -164,7 +164,7 @@ int main() {
     cin >> N;
     long long fact = 1;
     for (int i = 1; i <= N; i++) {
-        fact *= i;
+        fact =fact* i;
     }
     cout << fact;
 }
