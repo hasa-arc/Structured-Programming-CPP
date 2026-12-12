@@ -2,6 +2,17 @@
 
 #include <iostream>
 using namespace std;
+// Problem A
+int main() {
+    int A,B;
+    cin >> A >> B;
+    cout << A+B;    
+    }
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
 // Problem B
 int main() {
     int Q, M, F;
@@ -21,7 +32,6 @@ int main() {
     else {
         cout << "C";
     }
-    
     return 0;
 }
 
