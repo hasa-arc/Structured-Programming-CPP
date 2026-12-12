@@ -80,6 +80,29 @@ int main() {
 
 #include <iostream>
 using namespace std;
+ 
+int main() {
+    int N;
+    cin >> N;
+ 
+    if (N <= 1) {
+        cout << "Not Prime";
+        return 0;
+    }
+ 
+    for (int i = 2; i < N; i++) {
+        if (N % i == 0) {
+            cout << "Not Prime";
+            return 0;
+        }
+        
+    }
+    cout << "Prime";
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
 // Problem F
 int main(){
     int N, step=0;
