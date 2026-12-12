@@ -7,7 +7,6 @@ int main() {
     int A,B;
     cin >> A >> B;
     cout << A+B;    
-    
     return 0;
 }
 
@@ -79,4 +78,18 @@ int main() {
     }    
     cout << index;
     return 0;
+}
+
+#include <iostream>
+using namespace std;
+// Problem F
+int main(){
+    int N, step=0;
+    cin >> N;
+    while(N!=1){
+        if (N%2==0) N=N/2;
+        else N= 3*N+1;
+        step++;
+    }
+    cout << step;
 }
