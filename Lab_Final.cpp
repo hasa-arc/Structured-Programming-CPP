@@ -77,6 +77,6 @@ int main() {
             break;
         }
     }    
-    cout << position;
+    cout << index;
     return 0;
 }
