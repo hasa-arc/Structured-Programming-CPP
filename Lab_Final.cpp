@@ -91,3 +91,24 @@ int main(){
     }
     cout << step;
 }
+
+#include <iostream>
+using namespace std;
+ // Problem G
+int main() {
+    int N, count = 0,x ; 
+    cin>>N;
+ 
+    int note[] = {100, 50, 20, 10, 5, 2, 1};
+    
+    for (int i = 0; i < 7; i++) {
+        
+        x = N / note[i];
+        count = count + x;
+        
+        N = N % note[i];
+    }
+    
+    cout << count; 
+    return 0;
+}
