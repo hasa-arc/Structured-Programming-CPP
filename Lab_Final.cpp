@@ -2,7 +2,7 @@
 
 #include <iostream>
 using namespace std;
-
+// Problem B
 int main() {
     int Q, M, F;
     cin >> Q >> M >> F;
@@ -27,7 +27,7 @@ int main() {
 
 #include <iostream>
 using namespace std;
-
+// Problem C
 int main() {
     int N,points = 0,solved;
     cin >> N;
@@ -52,7 +52,7 @@ int main() {
 
 #include <iostream>
 using namespace std;
-
+// Problem D
 int main() {
     int N, K, index = -1;
     cin >> N;    
