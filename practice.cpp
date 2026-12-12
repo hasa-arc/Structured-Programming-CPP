@@ -17,9 +17,36 @@ int main() {
         cout << "B";
     }
     else {
-        // If they passed but total is less than 60, it MUST be 40-59
         cout << "C";
     }
+    
+    return 0;
+}
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int N;
+    cin >> N;
+    
+    int total_points = 0;
+    int solved;
+    
+    for (int i = 0; i < N; i++) {
+        cin >> solved; 
+        
+        if (solved >= 3) {
+            total_points = total_points + 5;
+        } 
+        else if (solved == 1 || solved == 2) {
+            total_points = total_points + 2;
+        } 
+        else {
+            total_points = total_points - 3;
+        }
+    }
+    cout << total_points;
     
     return 0;
 }
