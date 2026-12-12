@@ -52,23 +52,19 @@ int main() {
 using namespace std;
 
 int main() {
-    int N, K;
-    cin >> N;
-    
+    int N, K, index = -1;
+    cin >> N;    
     int a[N]; 
     for(int i = 0; i < N; i++) {
         cin >> a[i];
     }
-    cin >> K;    
-    int position = -1;
-    
+    cin >> K;       
     for(int i = 0; i < N; i++) {
         if(a[i] == K) {
-            position = i + 1; // 1-based index
+            index = i + 1; // 1-based index
             break;
         }
-    }
-    
+    }    
     cout << position;
     return 0;
 }
