@@ -52,23 +52,20 @@ int main() {
 using namespace std;
 
 int main() {
-    int N;
+    int N, K;
     cin >> N;
     
-    int a[100005]; // N can be up to 10^5, so make the array big enough
+    int a[N]; 
     for(int i = 0; i < N; i++) {
         cin >> a[i];
     }
-    
-    int K;
-    cin >> K;
-    
-    int position = -1; // Start by assuming it's not there
+    cin >> K;    
+    int position = -1;
     
     for(int i = 0; i < N; i++) {
         if(a[i] == K) {
-            position = i + 1; // Found it! 1-based index
-            break;            // Stop looking, we only want the FIRST one
+            position = i + 1; // 1-based index
+            break;
         }
     }
     
