@@ -37,8 +37,7 @@ using namespace std;
 // Problem C
 int main() {
     int N,points = 0,solved;
-    cin >> N;
-      
+    cin >> N;      
     for (int i = 0; i < N; i++) {
         cin >> solved; 
         
@@ -80,7 +79,7 @@ int main() {
 
 #include <iostream>
 using namespace std;
- 
+ // Problem E
 int main() {
     int N;
     cin >> N;
@@ -88,14 +87,12 @@ int main() {
     if (N <= 1) {
         cout << "Not Prime";
         return 0;
-    }
- 
+    } 
     for (int i = 2; i < N; i++) {
         if (N % i == 0) {
             cout << "Not Prime";
             return 0;
         }
-        
     }
     cout << "Prime";
     return 0;
