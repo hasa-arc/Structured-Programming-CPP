@@ -15,10 +15,8 @@ using namespace std;
 // Problem B
 int main() {
     int Q, M, F;
-    cin >> Q >> M >> F;
-    
+    cin >> Q >> M >> F;    
     int total = Q + M + F;
-  
     if (total < 40 || F < 20) {
         cout << "F";
     }
