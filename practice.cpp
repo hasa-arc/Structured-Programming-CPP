@@ -27,26 +27,23 @@ int main() {
 using namespace std;
 
 int main() {
-    int N;
+    int N,points = 0,solved;
     cin >> N;
-    
-    int total_points = 0;
-    int solved;
-    
+      
     for (int i = 0; i < N; i++) {
         cin >> solved; 
         
         if (solved >= 3) {
-            total_points = total_points + 5;
+            points = points + 5;
         } 
         else if (solved == 1 || solved == 2) {
-            total_points = total_points + 2;
+            points = points + 2;
         } 
         else {
-            total_points = total_points - 3;
+            points = points - 3;
         }
     }
-    cout << total_points;
+    cout << points;
     
     return 0;
 }
