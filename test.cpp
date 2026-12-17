@@ -1,4 +1,8 @@
-
+Problem 1 — Reverse and Sum of Digits (Sets 1 + 3): Given a positive integer N, print its reverse on the first line and the sum of its digits on the second line. Use a while loop.
+Sample Input: 58327
+Sample Output:
+72385
+25
 #include <iostream>
 using namespace std;
 int main(){
