@@ -3,6 +3,7 @@ Sample Input: 58327
 Sample Output:
 72385
 25
+    ---
 #include <iostream>
 using namespace std;
 int main(){
@@ -17,3 +18,19 @@ int main(){
 cout << rev <<endl<<sum;
 return 0;
 }
+OR
+#include <iostream>
+using namespace std;
+int main(){
+    int n, rev=0,sum=0,x;
+    cin >> n;
+    while(n>0){
+        x=n%10;
+        rev= rev*10+x;
+        sum=sum+x;
+        n=n/10;
+    }
+cout << rev <<endl<<sum;
+return 0;
+}
+
