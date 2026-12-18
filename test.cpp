@@ -34,7 +34,12 @@ cout << rev <<endl<<sum;
 return 0;
 }
 ---
-    
+Problem 3 — Prime Number Check (Set 3): Given a positive integer N, print Prime if N is prime, otherwise print Not Prime.
+Sample Input: 29 → Sample Output: Prime
+Sample Input: 51 → Sample Output: Not Prime
+
+
+---
 Problem 4 — Count Even and Odd (Set 4, Arrays): Given N, then N integers, print the even count first, then the odd count.
 Sample Input
 6
