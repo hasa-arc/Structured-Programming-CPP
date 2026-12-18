@@ -34,6 +34,13 @@ cout << rev <<endl<<sum;
 return 0;
 }
 ---
+Problem 4 — Count Even and Odd (Set 4, Arrays): Given N, then N integers, print the even count first, then the odd count.
+
+Sample Input
+6
+4 7 2 9 10 3
+Sample Output
+3 3
 #include <iostream>
 using namespace std;
 int main(){
