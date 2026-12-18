@@ -37,7 +37,22 @@ return 0;
 Problem 3 — Prime Number Check (Set 3): Given a positive integer N, print Prime if N is prime, otherwise print Not Prime.
 Sample Input: 29 → Sample Output: Prime
 Sample Input: 51 → Sample Output: Not Prime
-
+#include <iostream>
+using namespace std;
+int main(){
+int n;
+cin >>n;
+if(n<=1){
+    cout << "Not Prime";
+    return 0;
+}
+for (int i=2;i<n;i++){
+    if (n%i==0) cout << "Not Prime";
+    return 0;
+}
+cout<<"Prime";
+return 0;
+}
 
 ---
 Problem 4 — Count Even and Odd (Set 4, Arrays): Given N, then N integers, print the even count first, then the odd count.
