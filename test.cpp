@@ -103,3 +103,32 @@ for (int i=0;i<n;i++){
 cout<< position;
 return 0;
 }
+---
+Problem 6 — Code365 Challenge (lab final C archetype): A student does an N-day challenge, starting at 0 points. Each day: solving 3 or more problems earns +5, solving 1 or 2 earns +2, solving 0 loses 3 points. Print total points after N days.
+Sample Input
+5
+3 1 0 4 2
+Sample Output: 11
+#include <iostream>
+using namespace std;
+int main() {
+    int N,points = 0;
+    cin >> N;
+    int a[N];
+    for (int i = 0; i < N; i++) {
+        cin >> a[i]; 
+        
+        if (a[i] >= 3) {
+            points = points + 5;
+        } 
+        else if (a[i] >= 1) {
+            points = points + 2;
+        } 
+        else {
+            points = points - 3;
+        }
+    }
+    cout << points;
+    
+    return 0;
+}
