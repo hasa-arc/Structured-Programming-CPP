@@ -3,7 +3,7 @@ Sample Input: 58327
 Sample Output:
 72385
 25
-    ---
+// First attempt (buggy): loop condition uses shrinking n, fails for 1000
 #include <iostream>
 using namespace std;
 int main(){
@@ -18,7 +18,7 @@ int main(){
 cout << rev <<endl<<sum;
 return 0;
 }
-OR
+OR // Correct version: while (n > 0)
 #include <iostream>
 using namespace std;
 int main(){
@@ -31,6 +31,23 @@ int main(){
         n=n/10;
     }
 cout << rev <<endl<<sum;
+return 0;
+}
+---
+#include <iostream>
+using namespace std;
+int main(){
+int n, even=0,odd=0;
+cin >>n;
+int a[n];
+for(int i =0;i<n;i++){
+    cin >> a[i];
+}
+for (int i=0;i<n;i++){
+    if (a[i]%2==0) even++;
+    if(a[i]%2 != 0) odd++;
+}
+cout<< even<<" "<<odd;
 return 0;
 }
 
