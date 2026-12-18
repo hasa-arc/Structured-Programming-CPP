@@ -98,8 +98,8 @@ for (int i=0;i<n;i++){
     if( a[i] == k){
         position=i+1;
         break;
+    }
 }
 cout<< position;
 return 0;
 }
----
