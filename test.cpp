@@ -132,3 +132,28 @@ int main() {
     
     return 0;
 }
+---
+Problem 7 — Write the Output with Memory Model (midterm archetype):
+int total = 0;
+for (int i = 1; i <= 3; i++) {
+    for (int j = 1; j <= i; j++) {
+        total += j;
+        cout << total << " ";
+    }
+    cout << endl;
+}
+Method: memory-model table. Columns for i, j, total, and what prints. One row per inner-loop turn. Never trace in your head — the table is the answer the teacher marks.
+Memory-Model Full table:
+i=1, j=1: total = 0+1 = 1 → print 1, new line
+i=2, j=1: total = 1+1 = 2 → print 2
+i=2, j=2: total = 2+2 = 4 → print 4, new line
+i=3, j=1: total = 4+1 = 5 → print 5
+i=3, j=2: total = 5+2 = 7 → print 7
+i=3, j=3: total = 7+3 = 10 → print 10, new line
+
+Output:
+1
+2 4
+5 7 10
+---
+
