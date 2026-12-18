@@ -78,3 +78,27 @@ cout<< even<<" "<<odd;
 return 0;
 }
 
+Problem 5 — Find the Key (lab final D archetype): Given N, then N integers in boxes, then a key K. Print the position of K — counting positions from 1 here, not 0. If K appears more than once, print the first position. If K is not there, print -1.
+Sample Input
+5
+10 20 30 40 50
+30
+Sample Output: 3
+#include <iostream>
+using namespace std;
+int main(){
+int n, k, position=-1;
+cin >>n;
+int a[n];
+for(int i =0;i<n;i++){
+    cin >> a[i];
+}
+cin>> k;
+for (int i=0;i<n;i++){
+    if( a[i] == k){
+        position=i+1;
+        break;
+}
+cout<< position;
+return 0;
+}
