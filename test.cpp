@@ -133,6 +133,23 @@ int main() {
     return 0;
 }
 ---
+
+Problem 6B — Quiz Score (midterm 4a archetype): A student answers a quiz. Each correct answer earns 4 points, each wrong answer loses 1 point, unanswered earns 0. Read three integers: correct, wrong, unanswered. Print exactly in this format:
+Sample Input: 10 5 2 → Sample Output: Final Score = 35
+Five moves, quick:
+Detective: trap is the exact label Final Score = before the number.
+Story: "Score = correct×4, minus wrong×1, unanswered adds nothing."
+Trace: 10×4 = 40, minus 5 = 35 
+#include <iostream>
+using namespace std;
+int main() {
+    int correct, wrong, unanswered, score=0;
+    cin >> correct>> wrong>> unanswered;
+    score = correct*4 - wrong*1;
+    cout << "Final Score = "<< score;    
+    return 0;
+}
+---
 Problem 7 — Write the Output with Memory Model (midterm archetype):
 int total = 0;
 for (int i = 1; i <= 3; i++) {
@@ -156,19 +173,3 @@ Output:
 2 4
 5 7 10
 ---
-
-Problem 6B — Quiz Score (midterm 4a archetype): A student answers a quiz. Each correct answer earns 4 points, each wrong answer loses 1 point, unanswered earns 0. Read three integers: correct, wrong, unanswered. Print exactly in this format:
-Sample Input: 10 5 2 → Sample Output: Final Score = 35
-Five moves, quick:
-Detective: trap is the exact label Final Score = before the number.
-Story: "Score = correct×4, minus wrong×1, unanswered adds nothing."
-Trace: 10×4 = 40, minus 5 = 35 
-#include <iostream>
-using namespace std;
-int main() {
-    int correct, wrong, unanswered, score=0;
-    cin >> correct>> wrong>> unanswered;
-    score = correct*4 - wrong*1;
-    cout << "Final Score = "<< score;    
-    return 0;
-}
