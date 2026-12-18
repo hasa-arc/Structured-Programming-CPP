@@ -173,3 +173,13 @@ Output:
 2 4
 5 7 10
 ---
+One simple one. Read two numbers. Print their sum. Sample: 5 3 → 8. Write it.
+#include <iostream>
+using namespace std;
+int main() {
+    int A,B, SUM=0;
+    cin >> A>> B;
+    SUM = A+B;
+    cout <<SUM;    
+    return 0;
+}
