@@ -201,4 +201,18 @@ else{
     return 0;
 }
 ---
+Read one word. Print it backwards. Sample: cat → tac
+#include <iostream>
+#include <string>
+using namespace std;
+int main() {
+    string s, rev=" ";    
+    cin>>s;
+    for(int i= s.length() -1;i>=0;i--){
+        rev = rev+ s[i];
+    }
+    cout << rev;
+    return 0;
+}
+---
     
