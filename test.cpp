@@ -215,4 +215,21 @@ int main() {
     return 0;
 }
 ---
-    
+Read N. Print 1 + 2 + ... + N using recursion. Sample: 5 → 15
+Hint: same machine as factorial. Only change * to +, and name it sum.
+#include <iostream>
+#include <string>
+using namespace std;
+
+int fractional (int n){
+    if (n==1) return 1;
+    return n + fractional (n-1);
+}
+
+int main() {
+    int n;
+    cin >> n;
+    cout << fractional(n);
+    return 0;
+}
+
