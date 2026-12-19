@@ -183,3 +183,22 @@ int main() {
     cout <<SUM;    
     return 0;
 }
+---
+Read marks in three subjects. If any subject is below 40, print Fail. Otherwise print Pass.
+Sample: 90 35 95 → Fail
+Sample: 70 75 80 → Pass
+#include <iostream>
+using namespace std;
+int main() {
+int a,b,c;
+cin>>a>>b>>c;
+if (a<40 || b<40 || c<40){
+    cout<< "Fail";
+    }
+else{
+    cout <<"Pass";
+    }   
+    return 0;
+}
+---
+    
